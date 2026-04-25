@@ -1,0 +1,10 @@
+{
+  "id": "deer",
+  "name": "Deer",
+  "level": 4,
+  "maxCluesBeforeMove": 6,
+  "startDistance": { "min": 200, "max": 1200 },
+  "smellRange": 150,
+  "sightLevel": 4,
+  "hearingLevel": 4
+}

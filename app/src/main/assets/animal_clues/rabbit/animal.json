@@ -1,0 +1,10 @@
+{
+  "id": "rabbit",
+  "name": "Rabbit",
+  "level": 2,
+  "maxCluesBeforeMove": 3,
+  "startDistance": { "min": 40, "max": 240 },
+  "smellRange": 50,
+  "sightLevel": 2,
+  "hearingLevel": 4
+}
